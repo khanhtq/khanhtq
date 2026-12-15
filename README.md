@@ -1,6 +1,6 @@
 # Hi, I'm Tran Quoc Khanh
 
-**Software Engineer** · Java & Spring Boot
+![Software Engineer · Java & Spring Boot · Backend Development](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=1700&pause=2400&color=1687BB&vCenter=true&width=290&height=32&lines=Software+Engineer;Java+%26+Spring+Boot;Backend+Development)
 
 I build backend services, design REST APIs, and model data for web applications. I’m currently exploring cloud infrastructure and deployment automation.
 
