@@ -2,9 +2,9 @@
 
 **Software Engineer** · Java & Spring Boot
 
-I’m **Khanh**, an IT student at Ho Chi Minh City University of Education (HCMUE). I build backend services with **Java and Spring Boot**. My recent projects include live leaderboards and real-time chat.
+I’m a software engineer focused on backend development. I design REST APIs and databases for web applications, and I’ve built real-time features like live leaderboards and chat.
 
-As a software engineering intern at **LAZTAR**, I develop .NET services for sports venue bookings, write automated tests and debug issues with the frontend developers.
+I’m currently exploring cloud infrastructure and deployment automation to make it easier to run and update the services I build.
 
 ## Tech Stack
 
