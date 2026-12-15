@@ -2,9 +2,7 @@
 
 **Software Engineer** · Java & Spring Boot
 
-I’m a software engineer focused on backend development. I design REST APIs and databases for web applications, and I’ve built real-time features like live leaderboards and chat.
-
-I’m currently exploring cloud infrastructure and deployment automation to make it easier to run and update the services I build.
+I build backend services, design REST APIs, and model data for web applications. I’m currently exploring cloud infrastructure and deployment automation.
 
 ## Tech Stack
 
@@ -42,43 +40,7 @@ I’m currently exploring cloud infrastructure and deployment automation to make
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-353A49?style=flat&logo=githubcopilot&logoColor=white)
 
-### Competencies
-
-![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-005571?style=flat)
-![OOP](https://img.shields.io/badge/OOP-6D42AA?style=flat)
-![Database Design](https://img.shields.io/badge/Database%20Design-2B609A?style=flat)
-![System Design](https://img.shields.io/badge/System%20Design-08776A?style=flat)
-![Software Testing](https://img.shields.io/badge/Software%20Testing-394E76?style=flat)
-
-## Selected projects
-
-### [Study XP Tracker](https://github.com/khanhtq/study-tracking) · [Try the app ↗](https://studyxp.khaxnh.id.vn/)
-
-Students earn XP for time spent studying. To keep the leaderboard fair, I built a Spring Boot service that checks for regular heartbeats from each focus session. I used Redis sorted sets to update rankings in **O(log n)** time and WebSockets to push changes to connected users.
-
-`Java` `Spring Boot` `PostgreSQL` `Redis` `React` `Docker` `Terraform`
-
-### [FabricIO](https://github.com/Binh05/FabricIO-api)
-
-I built APIs for game purchases, authentication and social features. I also integrated Gemini so players can describe the kind of game they want and get recommendations in a chat.
-
-`C#` `ASP.NET Core` `PostgreSQL` `Amazon S3`
-
-### [Clondy](https://github.com/khanhtq/be-clondy)
-
-I led development of this photo-sharing app, coordinated code integration and built the APIs for friend requests and posts. I used Socket.IO for real-time chat.
-
-`Node.js` `Express` `MongoDB` `Redis` `Socket.IO`
-
-## Research
-
-**[Semantic image search](https://github.com/khanhtq/kg-semantic-image-retrieval)** · [Read the paper ↗](https://saudijournals.com/media/articles/SJEAT_104_145-151_qtFS8Zz.pdf)
-
-A search for *a person riding a motorcycle* should distinguish riding from standing beside the bike. Our system parses the query into a subject, a relationship and an object, then finds matching patterns in a Neo4j knowledge graph.
-
-Our paper in the *Saudi Journal of Engineering and Technology* reports **87% precision** and **92% recall** for the top 10 results on Visual Genome, a dataset of 108,077 images.
-
-## Education & recognition
+## Education
 
 **B.Sc. in Information Technology** (in progress) · GPA **3.72/4.00**
 
